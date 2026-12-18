@@ -11,7 +11,7 @@ export default function HeroSection({ profile }: { profile: PublicPortfolio["pro
       <div className="container mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
           <Reveal className="order-2 lg:order-1">
-            <h1 className="text-4xl sm:text-5xl xl:text-6xl font-bold font-mono leading-tight mb-4">{profile.greeting} <span className="text-primary glow-text">{profile.displayName}</span></h1>
+            <h1 className="text-4xl sm:text-5xl xl:text-6xl font-bold font-mono leading-tight mb-4">{profile.greeting}</h1>
             <p className="text-lg sm:text-xl xl:text-2xl font-mono text-muted-foreground mb-6 leading-relaxed">{profile.tagline.split("|").map((part, index) => <span key={index} className={index === 0 ? "text-primary" : "text-foreground/80"}>{index > 0 && " | "}{part.trim()}</span>)}</p>
             <div className="flex flex-wrap gap-4">
               <a href="#contact" className="btn-primary inline-flex items-center gap-2">Contact Me<ArrowRight size={18} aria-hidden="true" /></a>
