@@ -2,7 +2,7 @@
 
 A personal portfolio with an owner dashboard. Update your content without editing code, and customize the colors, fonts, and layout to match your style.
 
-Built by **Md Miftahul Islam Ardi**. Original site: [mohammadardi.online](https://mohammadardi.online). The live site may differ from the latest repository code.
+Built by **Md Miftahul Islam Ardi**. Original site: [mohammadardi.site](https://mohammadardi.site). The live site may differ from the latest repository code.
 
 > **Release status:** this is a working project, not yet a fully verified production template. Dependency advisories and additional tests remain. See [release readiness](../docs/reviews/RELEASE_READINESS.md).
 
@@ -142,7 +142,7 @@ Some branding still lives in source files:
 - **SEO name, description, canonical domain:** `app/layout.tsx`.
 - **Sitemap/robots domain:** `app/sitemap.ts`, `app/robots.ts`.
 - **Social preview/favicon:** `app/opengraph-image.tsx`, `app/icon.svg`.
-- **Personal labels:** search for `Ardi` and `mohammadardi.online`, including the admin header and resume labels.
+- **Personal labels:** search for `Ardi` and `mohammadardi.site`, including the admin header and resume labels.
 - **Contact provider:** Set `NEXT_PUBLIC_EMAILJS_SERVICE_ID`, `NEXT_PUBLIC_EMAILJS_TEMPLATE_ID`, `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY`, and `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` in your environment. Configure Google allowed domains (including localhost for development) and provider-side CAPTCHA/origin restrictions before enabling the form. Do not use the original owner's email service for your copy.
 
 Changing `APP_URL` alone does not change hardcoded SEO URLs. Replace all personal assets with your own material.

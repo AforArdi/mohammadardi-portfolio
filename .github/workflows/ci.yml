@@ -45,4 +45,4 @@ jobs:
         env:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL || 'https://klwiaojcrxkbganysaep.supabase.co' }}
           NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_ZTbgKpESd2-l0pE17vOD_A_goQGHnoC' }}
-          APP_URL: ${{ secrets.APP_URL || 'https://mohammadardi-portfolio.vercel.app' }}
+          APP_URL: ${{ secrets.APP_URL || 'https://mohammadardi.site' }}

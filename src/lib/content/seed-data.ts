@@ -2,7 +2,7 @@ export const initialProfile = {
   greeting: "Hi, I'm", displayName: "Ardi", fullName: "Md Miftahul Islam Ardi",
   tagline: "Building | Debugging | Improving", aboutHeading: "about-me",
   aboutBio: "An entry-level web developer passionate about building modern full-stack applications. Skilled at solving technical challenges with quick research, AI-supported debugging, and hands-on project work, all while eagerly improving both frontend and backend abilities.",
-  availabilityText: "Open for new opportunities", contactEmail: "miftahulislam9037@gmail.com",
+  availabilityText: "Open for new opportunities", contactEmail: "hello@mohammadardi.site",
 };
 export const initialSkills = [
   ["HTML", "simple-icons:html5", "#E34F26"], ["CSS", "simple-icons:css", "#1572B6"],

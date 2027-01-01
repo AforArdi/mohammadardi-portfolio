@@ -9,7 +9,7 @@ const title = "Ardi — Full Stack Developer";
 const description = "Md Miftahul Islam Ardi — web developer building modern full-stack applications with React, Next.js, Node.js, and MongoDB. Explore my projects, skills, and achievements.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mohammadardi.online"),
+  metadataBase: new URL("https://mohammadardi.site"),
   title: { default: title, template: "%s | Ardi" },
   description,
   alternates: { canonical: "/" },
